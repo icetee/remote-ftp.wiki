@@ -1,4 +1,7 @@
 # SFTP
+
+Generate initial SFTP Config file for project by going to Packages > Remote-FTP > Create SFTP Config File
+
 ## general options
 * protocol: must be set to sftp for sftp ;)
 * host: mandatory
@@ -9,7 +12,7 @@
 * connTimeout: ?
 * keepalive: ?
 
-## options for authentification
+## options for authentication
 ### general
 * user + password: set pass, other options have to be emty
 * key: set privatekey to the path to your private key, set passphrase if key is encrypted
