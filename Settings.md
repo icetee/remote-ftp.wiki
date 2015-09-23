@@ -22,3 +22,8 @@ Generate initial SFTP Config file for project by going to Packages > Remote-FTP 
 * Windows and pageant: enter "pageant" for agent
 * Windows and ssh/cygwin: ?
 * Mac: ?
+
+## faq
+
+### Usage of self-signed certs
+Use `"secureOptions": { "rejectUnauthorized": false}` if you want to bypass the certificate check
