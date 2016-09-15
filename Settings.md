@@ -21,7 +21,7 @@ Generate initial SFTP Config file for project by going to Packages > Remote-FTP 
 * Linux: get socket for ssh-agent by running "echo $SSH_AUTH_SOCK". Paste the path to the agent option, leaving private key and passphrase empty. (Changerequest for getting the socket via the environment variabl by entering "env" pending)
 * Windows and pageant: enter "pageant" for agent
 * Windows and ssh/cygwin: ?
-* Mac: ?
+* Mac: enter "env" for agent
 
 ## faq
 
