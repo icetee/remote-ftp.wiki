@@ -14,3 +14,10 @@ apm install remote-ftp
 5. All basic commands (connect, disconnect, ...) are available from the sidebar context menu and the Command Palette
 
 **The multiproject mod is a very alpha / beta version. For the time being, only 1 project is supported at one time!**
+
+# Configuration in project
+There are two configuration options for the package.  
+
+**Global** is `Packages > Settings view > Open` and `Packages` tab after search `Remote-FTP` and click `Settings` button. Here you can set up operational strategies.
+
+**Local** is always located in the project folder.
