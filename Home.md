@@ -5,3 +5,12 @@ Or if `apm` (Atom Package Manager) command line tool is installed.
 ```
 apm install remote-ftp
 ```
+
+# Usage
+1. Open an existing project or create a new one (File -> Open folder...)
+2. Open remote-ftp sidebar (Packages -> Remote-FTP -> Toggle)
+3. Create a configuration file for your project (Packages -> Remote-FTP -> Create (s)FTP config file)
+4. Once connected you should be seeing the content of the remote connection
+5. All basic commands (connect, disconnect, ...) are available from the sidebar context menu and the Command Palette
+
+**The multiproject mod is a very alpha / beta version. For the time being, only 1 project is supported at one time!**
