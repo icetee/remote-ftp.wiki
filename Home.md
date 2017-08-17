@@ -7,9 +7,9 @@ apm install remote-ftp
 ```
 
 # Usage
-1. Open an existing project or create a new one (File -> Open folder...)
-2. Open remote-ftp sidebar (Packages -> Remote-FTP -> Toggle)
-3. Create a configuration file for your project (Packages -> Remote-FTP -> Create (s)FTP config file)
+1. Open an existing project or create a new one (File > Open folder...)
+2. Open remote-ftp sidebar (Packages > Remote-FTP > Toggle)
+3. Create a configuration file for your project (Packages > Remote-FTP > Create (s)FTP config file)
 4. Once connected you should be seeing the content of the remote connection
 5. All basic commands (connect, disconnect, ...) are available from the sidebar context menu and the Command Palette
 
@@ -21,3 +21,5 @@ There are two configuration options for the package.
 **Global** is `Packages > Settings view > Open` and `Packages` tab after search `Remote-FTP` and click `Settings` button. Here you can set up operational strategies.
 
 **Local** is always located in the project folder.
+
+The configuration file is always named .ftpconfig and create on `Packages > Remote-FTP > Create (S)FTP config file` 
